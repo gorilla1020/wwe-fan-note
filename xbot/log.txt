@@ -443,3 +443,6 @@
 2026-12-15 03:54:13Z clips WWE の読み取り失敗 402 {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required","type":"https://api.x.com/2/problems/credits-depleted"}
 2026-12-15 03:54:14Z clips WWENXT の読み取り失敗 402 {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required","type":"https://api.x.com/2/problems/credits-depleted"}
 2026-12-15 03:54:14Z clips 動画ポスト 0 本中 0 本を文字起こし
+2026-12-15 04:43:46Z clips WWE の読み取り失敗 402 {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required","type":"https://api.x.com/2/problems/credits-depleted"}
+2026-12-15 04:43:46Z clips WWENXT の読み取り失敗 402 {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required","type":"https://api.x.com/2/problems/credits-depleted"}
+2026-12-15 04:43:46Z clips 動画ポスト 0 本中 0 本を文字起こし
