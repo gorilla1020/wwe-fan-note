@@ -54,7 +54,7 @@ const NEWS = [
  b:"11月7日にリヤドで予定されているクラウン・ジュエルについて、WWE社内で予定どおりサウジへ行くかどうかの話し合いが出ていると、フィギュア・フォー・ウィークリーのブライアン・アルバレスが伝えた。リヤドの空港などへの攻撃が報じられ、米国大使館も注意を呼びかけている。大会は予定表に残っていて、会場の準備も始まっているという。",
  tags:["大会・日程"], who:[],
  src:[["Figure Four Weekly（Wrestling Incが紹介）","https://www.wrestlinginc.com/2281871/wwe-crown-jewel-2026-big-topic-conversation-strikes-intensify/"]],
- res:"open", rn:"予定どおりリヤドで開かれるかどうか。"},
+ res:"hit", rn:"11月7日、リヤドのザ・ヴェニュー（ANBアリーナ）で開かれた（11月8日のThe Nationalの記事で確認）。"},
 
 {id:"n-wm43-early-card", d:"2026-10-16", k:"rum", t:"レッスルマニア43のメイン候補、早くも名前が挙がる",
  b:"レスルボーツによると、レッスルマニア43の初期案として、世界ヘビー級王者ローマン・レインズ対オバ・フェミが有力になっていて、メインにという声もある。コーディ・ローデスとCMパンクも大きな役割を担う見込みで、サマースラムの再戦の案もあるという。けがで休んでいるリア・リプリーも、回復しだいで女子の大きな試合に関わる見込み。日程の発表は今のところ後回しとのこと。",
@@ -72,7 +72,7 @@ const NEWS = [
  b:"10月8日の報道の続報。デイブ・メルツァーによると、リヤドへ行けなくなった場合の備えはあるものの、WWEはそれを表立って認められないという。代わりの案が出るのは、サウジ側のトゥルキ・アルシャイフ氏が安全でないと判断したときだけになりそうだとしている。選手以外のスタッフの一部からサウジ行きに反対の声が出ていて、会社は「足並みをそろえたい」考えだという。",
  tags:["大会・日程"], who:[],
  src:[["Wrestling Observer Radio（Wrestling Incが紹介）","https://www.wrestlinginc.com/2287805/wwe-united-front-amidst-crown-jewel-uncertainty/"]],
- res:"open", rn:"予定どおりリヤドで開かれるかどうか。"},
+ res:"hit", rn:"11月7日、リヤドのザ・ヴェニュー（ANBアリーナ）で開かれた（11月8日のThe Nationalの記事で確認）。"},
 
 {id:"n-cj2026-us-venue", d:"2026-10-15", k:"rum", t:"クラウン・ジュエル2026、米国内に「控えの会場」の話",
  b:"10月8日・15日の報道の続報。レスルボーツによると、大会は今のところ予定どおり進んでいるが、必要になったときのために米国内の代わりの会場が用意できているという。リヤドの空港への攻撃が報じられたことを受けて、サウジ行きを不安視する声が出ていた。",
@@ -84,7 +84,7 @@ const NEWS = [
  b:"10月8日・15日の報道の続報。ロイター通信によると、米国務省がサウジアラビアにいる緊急でない職員と家族に国外退去を命じた。フーシ派による民間施設への攻撃が続いていることが理由という。デイブ・メルツァーは、WWEがクラウン・ジュエルで受け取る額を約5000万〜5500万ドル、来年のレッスルマニア43を約1億5000万ドルと見ているとWrestling Incが伝えた。",
  tags:["大会・日程","レッスルマニア43"], who:[],
  src:[["Reuters／Wrestling Observer（Wrestling Incが紹介）","https://www.wrestlinginc.com/2293746/us-state-dept-orders-diplomats-out-saudi-arabia-ahead-wwe-crown-jewel/"]],
- res:"open", rn:"予定どおりリヤドで開かれるかどうか。"},
+ res:"hit", rn:"11月7日、リヤドのザ・ヴェニュー（ANBアリーナ）で開かれた（11月8日のThe Nationalの記事で確認）。"},
 
 {id:"n-cj2026-travel", d:"2026-10-23", k:"rep", t:"クラウン・ジュエル2026、渡航と収録の段取りが伝わる",
  b:"10月21日の報道の続報。PWInsiderによると、WWEは11月7日のクラウン・ジュエルを予定どおりリヤドで開く方針という。Fightful Selectは、渡航に合わせて11月2日にSmackDownを前もって収録し、大会後は9日のRAWから米国に戻る段取りだと伝えた。メルツァーは、サウジでの大会を手放すと四半期の利益に響くことが判断の背景にあると見ている。",
@@ -102,7 +102,7 @@ const NEWS = [
  b:"10月21日の報道の続報。POST Wrestlingによると、在サウジアラビア米国大使館が10月25日、国内の空港を使う際は「細心の注意」を払うよう求める警戒情報を出した。空港への攻撃や空域の閉鎖、欠航のおそれがあるためという。リヤドの空港は一部で運航を再開している。WWEは11月7日の大会について、変更を発表していない。",
  tags:["大会・日程"], who:[],
  src:[["POST Wrestling","https://www.postwrestling.com/2026/10/25/u-s-embassy-urges-extreme-caution-at-saudi-airports-in-fresh-alert-ahead-of-wwe-crown-jewel/"]],
- res:"open", rn:"予定どおりリヤドで開かれるかどうか。"},
+ res:"hit", rn:"11月7日、リヤドのザ・ヴェニュー（ANBアリーナ）で開かれた（11月8日のThe Nationalの記事で確認）。"},
 
 {id:"n-cj2026-staff-unease", d:"2026-10-26", k:"rep", t:"クラウン・ジュエル2026、主催側との話し合いと社内の空気",
  b:"10月23日の報道の続報。Fightful Selectによると、WWEはリヤド開催の方針を変えておらず、現地の主催側と絶えず連絡を取り合っているという。一方で、スタッフや選手の一部はこの状況に不満を持っていると伝えた。WWEから大会の変更は発表されていない。",
@@ -240,5 +240,11 @@ const NEWS = [
 {"id": "n-bayley-staying", "d": "2026-12-15", "k": "rep", "t": "契約が注目されていたある女子選手、当面は残るとの見立て", "b": "デイブ・メルツァーがWrestling Observer Radioで、ベイリーは「少なくとも今のところは」WWEに残ると話したとWrestling Incが伝えた。今年の夏から契約切れが近いとされ、他団体へ移るとの見方も出ていた。契約を延長したかどうかについて、新しい情報や正式な発表はない。", "tags": ["選手"], "who": ["Bayley"], "src": [["Wrestling Observer Radio（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2347306/wwe-dave-meltzer-bayley-remain-at-least-for-now/"]], "res": "open", "rn": "ベイリーがWWEに残るかどうか。"},
 {"id": "n-cena-classic-2027", "d": "2026-12-15", "k": "rep", "t": "12月の特別なRAWの催し、来年も開く見込みとの話", "b": "Wrestling Observerのブライアン・アルバレスによると、WWEの社内では「ジョン・シナ・クラシック」は成功と受け止められていて、2027年も12月ごろに開かれると見ている関係者がいるという。参加したNXTの選手の多くが、来年2月6日のロイヤルランブルにも出る見込みだとWrestling Incが伝えた。具体的な名前ははっきりしていない。", "tags": ["大会・日程"], "who": ["John Cena"], "src": [["Wrestling Observer／F4W（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2347420/wwe-john-cena-classic-backstage-update-plans-inaugural-participants/"]], "res": "open", "rn": "2027年にも開かれるかどうか。"},
 {"id": "n-cody-nagging", "d": "2026-12-16", "k": "self", "t": "ある大物、この数か月の心境と体の状態を明かす", "b": "コーディ・ローデスがSiriusXMの番組「Busted Open」で、この数か月は少し自信をなくしていて、細かいけがもいくつか抱えていると話したとFightfulが伝えた。けがの場所は明かしていない。裏方での役割を任されたことで、自信を取り戻しつつあるという。", "tags": ["選手"], "who": ["Cody Rhodes"], "src": [["Busted Open（Fightfulが紹介）", "https://www.fightful.com/wrestling/cody-rhodes-ive-been-a-bit-down-on-myself-in-the-last-few-months-dealing-with-some-nagging-injuries/"]], "res": "", "rn": ""},
-{"id": "n-dralistico-expired", "d": "2026-12-16", "k": "rep", "t": "WWEが関心とされた他団体の選手、契約が満了", "b": "10月29日の噂の続報。F4Wのブライアン・アルバレスによると、ドラリスティコのAEWとの契約は12月15日で切れ、その時点で再契約はしていないという。ただし話し合いは続いていて、AEWに残る可能性もある。WWEが関心を持ち、AAAで起用するのではないかとの見方も出ているとWrestling Incが伝えた。", "tags": ["選手"], "who": ["Dragon Lee"], "src": [["F4W（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2348457/dralistico-aew-contract-expired-resigned-negotiations/"]], "res": "open", "rn": "ドラリスティコがWWEかAAAに移るかどうか。"}
+{"id": "n-dralistico-expired", "d": "2026-12-16", "k": "rep", "t": "WWEが関心とされた他団体の選手、契約が満了", "b": "10月29日の噂の続報。F4Wのブライアン・アルバレスによると、ドラリスティコのAEWとの契約は12月15日で切れ、その時点で再契約はしていないという。ただし話し合いは続いていて、AEWに残る可能性もある。WWEが関心を持ち、AAAで起用するのではないかとの見方も出ているとWrestling Incが伝えた。", "tags": ["選手"], "who": ["Dragon Lee"], "src": [["F4W（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2348457/dralistico-aew-contract-expired-resigned-negotiations/"]], "res": "open", "rn": "ドラリスティコがWWEかAAAに移るかどうか。"},
+{"id": "n-rumble2027-40man", "d": "2026-12-17", "k": "rum", "t": "ロイヤルランブル2027、節目に合わせて試合の形を変える案", "b": "WrestleVotesによると、来年2月6日のロイヤルランブルが40回目の節目にあたることから、男女それぞれの出場人数をいつもの30人から40人に増やす案がWWEの社内で話し合われたという。まだ決まってはいないが、案は残っていて、採用されればこの先数週間のうちに告知される可能性があるとWrestling Incが伝えた。40人で行われたのは、過去に2011年の男子の試合だけ。", "tags": ["大会・日程"], "who": [], "src": [["WrestleVotes／Fightful Select（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2350013/wwe-reportedly-floating-idea-40-man-royal-rumble/"]], "res": "open", "rn": "40人に増やして行われるかどうか。"},
+{"id": "n-reigns-bk-nutrition", "d": "2026-12-17", "k": "self", "t": "ある大物、コーチと組んでサプリメントの会社を始める", "b": "ローマン・レインズが自身のXで、コーチを務めるボディビルダーのブラク・キングと組み、サプリメントのブランド「BK Nutrition」を始めたと明かしたとWrestling Incが伝えた。レインズは共同オーナーという立場。いろいろな製品を試すのに疲れ、自分の基準に合うものを作ることにしたという。今年のレッスルマニアの前から自分でも使っていると説明している。", "tags": ["選手"], "who": ["Roman Reigns"], "src": [["本人のX（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2348902/wwe-roman-reigns-supplements-burak-king-bk-nutrition/"]], "res": "", "rn": ""},
+{"id": "n-espn-disney-more", "d": "2026-12-16", "k": "off", "t": "ESPNの幹部、WWEとディズニーの共同企画に前向き", "b": "ESPNで番組編成と権利の獲得を担当するブレント・コルボーン副社長がVarietyの取材に、ディズニー・ワールドの施設で収録したWWEの特別番組を、この先の共同企画の足がかりにしたいという考えを話したとWrestling Incが伝えた。「many more」につながることを期待しているという。次の企画の具体的な中身は示されていない。", "tags": ["大会・日程"], "who": [], "src": [["Variety（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2348608/espn-wwe-disney-worlds-collide-doomsday-collaborations-many-more/"]], "res": "", "rn": ""},
+{"id": "n-spike-hof-saudi", "d": "2026-12-16", "k": "self", "t": "往年のタッグ屋、殿堂入りの式典がサウジなら断ると話す", "b": "スパイク・ダッドリーがディーボン・ダッドリーのポッドキャストで、もし殿堂入りの声がかかっても、式典がサウジアラビアで開かれるなら行くつもりはないと話したとWrestling Incが伝えた。選ばれればうれしいが、決めるのは自分ではないとも語ったという。来年の式典については、サウジ側のトゥルキ・アルシャイフ氏が8月に、レッスルマニアの週末にリヤドで開かれる見込みだと述べていた。", "tags": ["レッスルマニア43", "選手"], "who": ["Spike Dudley", "D-Von Dudley"], "src": [["D-Von Dudleyのポッドキャスト（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2345896/wwe-spike-dudley-turn-down-hall-of-fame-induction-saudi-arabia/"]], "res": "", "rn": ""},
+{"id": "n-cena-classic-idea", "d": "2026-12-16", "k": "self", "t": "12月の特別なRAWの催し、どこまでが発案者の考えだったのか", "b": "ジョン・シナがサム・ロバーツの番組「Notsam Wrestling」で、「ジョン・シナ・クラシック」の成り立ちを説明したとWrestling Incが伝えた。NXTの選手を本隊の大物と組ませて大きな舞台に立たせることと、ファンに投票してもらうことは自分の案だったという。一方、ディズニー・ワールドを会場にしたことは自分の発案ではなく、事業面に詳しい人たちの仕事だと話した。", "tags": ["大会・日程"], "who": ["John Cena"], "src": [["Notsam Wrestling（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2347569/wwe-john-cena-classic-clarifies-elements-his-idea/"]], "res": "", "rn": ""},
+{"id": "n-hhh-vince-lessons", "d": "2026-12-16", "k": "self", "t": "トリプルH、前の責任者から学んだことと自分との違いを語る", "b": "トリプルHがネット番組「Insight」で、ビンス・マクマホンから学んだことを話したとWrestling Incが伝えた。プロレスは頭で考えるより「感じる」仕事だという教えや、選手の声に耳を傾ける大切さを挙げたという。自分とは人柄が違うので運営のやり方も違い、それには良い面も悪い面もあると説明した。仕事と私生活の釣り合いという考え方には否定的で、休暇中にも仕事の時間を取っているという。", "tags": ["選手"], "who": ["Triple H", "Vince McMahon"], "src": [["Insight with Chris Van Vliet（Wrestling Incが紹介）", "https://www.wrestlinginc.com/2346138/wwe-triple-h-vince-mcmahon-learned-differences-work-life-balance/"]], "res": "", "rn": ""}
 ];
