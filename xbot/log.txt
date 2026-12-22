@@ -594,3 +594,6 @@
 2026-12-21 15:58:47Z 投稿失敗 402 {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required","type":"https://api.x.com/2/problems/credits-depleted"}
 2026-12-21 22:56:26Z sched-20261220232826.json #3 は予約時刻を大きく過ぎたので出さずに閉じた
 2026-12-21 22:56:26Z sched-20261220232826.json #4 は予約時刻を大きく過ぎたので出さずに閉じた
+2026-12-22 01:05:26Z clips WWE の読み取り失敗 402 {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required","type":"https://api.x.com/2/problems/credits-depleted"}
+2026-12-22 01:05:26Z clips WWENXT の読み取り失敗 402 {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required","type":"https://api.x.com/2/problems/credits-depleted"}
+2026-12-22 01:05:26Z clips 動画ポスト 0 本中 0 本を文字起こし
