@@ -749,3 +749,4 @@
 2026-12-27 16:32:30Z 投稿失敗 402 {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required","type":"https://api.x.com/2/problems/credits-depleted"}
 2026-12-27 21:03:42Z sched-20261226232829.json #4 は予約時刻を大きく過ぎたので出さずに閉じた
 2026-12-28 08:10:50Z sched-20261227232436.json #1 は予約時刻を大きく過ぎたので出さずに閉じた
+2026-12-28 19:07:19Z sched-20261227232436.json #2 は予約時刻を大きく過ぎたので出さずに閉じた
